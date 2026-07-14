@@ -1,0 +1,6 @@
+{
+  "name": "SlideForge AI",
+  "description": "Convert markdown outlines or URLs into professional presentation slide decks, Word outlines, printable PDFs, and txt files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

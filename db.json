@@ -1,0 +1,915 @@
+{
+  "profiles": [
+    {
+      "id": "admin-user",
+      "username": "admin",
+      "email": "admin@slideforge.ai",
+      "fullName": "System Admin",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=admin",
+      "subscriptionTier": "enterprise",
+      "presentationsCount": 5,
+      "imagesGenerated": 12,
+      "passwordHash": "d94fffad9457bcbe4273254382f8b326824c94c9e65a5b7390626b521aa508c0fcbf435da15e7ac2b6792f710e3b7682dac4e64116441daa8282f8f5f68b985d",
+      "passwordSalt": "5e61d738621e01a7104c48ee9b18dd5c",
+      "createdAt": "2026-07-13T09:38:40.865Z",
+      "updatedAt": "2026-07-13T09:38:40.865Z"
+    },
+    {
+      "id": "free-user",
+      "username": "free",
+      "email": "free@slideforge.ai",
+      "fullName": "Free Explorer",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=free",
+      "subscriptionTier": "free",
+      "presentationsCount": 2,
+      "imagesGenerated": 2,
+      "passwordHash": "225617bf001d3ff0293109f3285a7a5e8ed70bf885e461fd60a87ac9c4214dd16ec03fa9bd3618925dc3ee2f7382c13e5fb62cdff78f0bd338ddb370b71958d2",
+      "passwordSalt": "b2e4deb31b5805f16a482afd75107ef2",
+      "createdAt": "2026-07-13T09:38:40.866Z",
+      "updatedAt": "2026-07-13T12:36:56.494Z"
+    },
+    {
+      "id": "usr_lo4mpj8fu",
+      "username": "crypto_tester_6nh8xk",
+      "email": "crypto_tester_6nh8xk@slideforge.ai",
+      "fullName": "Cryptographic Tester",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=crypto_tester_6nh8xk",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "8705c023af6538b5b785e89e04e40c5ff59cf7b6ea080fb3c63ed4d76f2da2c0b33962e10798d091a32bdb042af99a9c93b5a324cf1cba057a2bb6f6287daf9c",
+      "passwordSalt": "de150d7f2fc63c28b05e878e6bb1afb3",
+      "createdAt": "2026-07-13T11:53:55.525Z",
+      "updatedAt": "2026-07-13T11:53:55.525Z"
+    },
+    {
+      "id": "usr_hjkwhpdu2",
+      "username": "usera_wrgl4i",
+      "email": "usera_wrgl4i@slideforge.ai",
+      "fullName": "usera_wrgl4i",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=usera_wrgl4i",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "a8e324461533c08a6174d5d207df349740377c46b209a47a65cf7374a45cf391656746a55c4fd1e3fd86364c15dc3a2e6ec2977ffa9b8e12ff5429428bbd732b",
+      "passwordSalt": "db40a2a2fdba6cab998b27adebd45f3f",
+      "createdAt": "2026-07-13T11:53:55.640Z",
+      "updatedAt": "2026-07-13T11:53:55.921Z"
+    },
+    {
+      "id": "usr_c5homqajm",
+      "username": "userb_6jxz2f",
+      "email": "userb_6jxz2f@slideforge.ai",
+      "fullName": "userb_6jxz2f",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=userb_6jxz2f",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "03b3891f4b9616128f60fc46f581904d3bba796f6c115a8a8085b645e729a33ea89a484b98284a5870f078de46f836b081f3d195bbe12725a824c3005237367c",
+      "passwordSalt": "33d4c56118eed1f6dbf2ebe7b79a554f",
+      "createdAt": "2026-07-13T11:53:55.877Z",
+      "updatedAt": "2026-07-13T11:53:55.877Z"
+    },
+    {
+      "id": "usr_rmapkafue",
+      "username": "guard_5tz3ig",
+      "email": "guard_5tz3ig@slideforge.ai",
+      "fullName": "guard_5tz3ig",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=guard_5tz3ig",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "3562d2f77e599a0b8009a509a8451a8599b28eec4835040d60191bce4a167e5ad48c8293f8eaca8de8dbb15c7ad3c6c5733653335bbcd7077de68d4c791dbb34",
+      "passwordSalt": "4d546f0951b9bd19b64be6b50a236274",
+      "createdAt": "2026-07-13T11:53:55.999Z",
+      "updatedAt": "2026-07-13T11:53:55.999Z"
+    },
+    {
+      "id": "usr_bv1if8f03",
+      "username": "moderator_6d75gj",
+      "email": "moderator_6d75gj@slideforge.ai",
+      "fullName": "moderator_6d75gj",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=moderator_6d75gj",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "bfd56abdc620f65bd95d94bb51b798cdeaf5e7dfbdd4625493d636820003bf88c22ad18b804977ae5c24223a9756c028c799ce3d0944959a7338d57e9fbb2671",
+      "passwordSalt": "7256aaaac7f5cbce593c05584a8bfd6c",
+      "createdAt": "2026-07-13T11:53:56.043Z",
+      "updatedAt": "2026-07-13T11:53:56.051Z"
+    },
+    {
+      "id": "usr_t8sjb2ipt",
+      "username": "crypto_tester_mlz73e",
+      "email": "crypto_tester_mlz73e@slideforge.ai",
+      "fullName": "Cryptographic Tester",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=crypto_tester_mlz73e",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "69a8c14735202faf95d46043fd930d0dd5bb1bb321ca2adb6b0431eb6c99cf0001689e03467f9c196dc483881e32e3c6a90fec50babbd6c03f90d44179d8ae6a",
+      "passwordSalt": "ca1f1dedc7803c322f40d606e8d0399e",
+      "createdAt": "2026-07-13T12:13:25.454Z",
+      "updatedAt": "2026-07-13T12:13:25.454Z"
+    },
+    {
+      "id": "usr_aksyay67u",
+      "username": "usera_jnhaq7",
+      "email": "usera_jnhaq7@slideforge.ai",
+      "fullName": "usera_jnhaq7",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=usera_jnhaq7",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "e5e77801b73944d1ef78a8c6aca82a45d23f4227b0b316a38db3fef6db9e9bd237e6b0f567f5443dd6bbe57d217e6f0694cd2399c2431684a0cfb4a1b289ef5b",
+      "passwordSalt": "e82141c246dff17c8327095a65b710d1",
+      "createdAt": "2026-07-13T12:13:25.484Z",
+      "updatedAt": "2026-07-13T12:13:25.506Z"
+    },
+    {
+      "id": "usr_vnewzs2ne",
+      "username": "userb_yitatv",
+      "email": "userb_yitatv@slideforge.ai",
+      "fullName": "userb_yitatv",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=userb_yitatv",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "f54a07403ecbfcb209d6c6b960ac548c31c5913d08701934e80bed7fdc2709cdc2b68c8dc6c63307393c1efa26de72017b9bda3586b13c36a20ef93efb7a368e",
+      "passwordSalt": "8d9f0d9182508b8a5e446f10301da05d",
+      "createdAt": "2026-07-13T12:13:25.490Z",
+      "updatedAt": "2026-07-13T12:13:25.490Z"
+    },
+    {
+      "id": "usr_tw7luudr8",
+      "username": "guard_yna5al",
+      "email": "guard_yna5al@slideforge.ai",
+      "fullName": "guard_yna5al",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=guard_yna5al",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "e83526d0bf9122a1a1ec490d963ebeee8915452f599b488e98c525f77f7098058d1f3ce572759994b5ec4b5545a5de3a88859f9d4c1d74ce3dbd81c3fb1dc387",
+      "passwordSalt": "94dd4b4c315d30cbb70e6dd6e6a6fafc",
+      "createdAt": "2026-07-13T12:13:25.540Z",
+      "updatedAt": "2026-07-13T12:13:25.540Z"
+    },
+    {
+      "id": "usr_wmaux9zw8",
+      "username": "moderator_5to848",
+      "email": "moderator_5to848@slideforge.ai",
+      "fullName": "moderator_5to848",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=moderator_5to848",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "e679e17a5686a441ddb69f45431c82372ea3fbb834b170eb375808965e4f454bc2e5e459b2504bfd1f2a1e4e58288b4a584bd4340370b8370ab8214d00fa37b5",
+      "passwordSalt": "8c75db0571dba9d796e0554f9ad63ac8",
+      "createdAt": "2026-07-13T12:13:25.598Z",
+      "updatedAt": "2026-07-13T12:13:25.604Z"
+    },
+    {
+      "id": "usr_yzzgqe6he",
+      "username": "import_tester_v5tc6v",
+      "email": "import_tester_v5tc6v@slideforge.ai",
+      "fullName": "Markdown Importer Tester",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=import_tester_v5tc6v",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "fcbab156bc8d27ae4257825ae8b63941be1684e533ab5198acbea62a1879a33b36275cab8f53f2e0f12fde11c5fe881b9b759a444592d491f38053c877f07828",
+      "passwordSalt": "35f26d451525908c807352048a199aa1",
+      "createdAt": "2026-07-13T12:13:25.627Z",
+      "updatedAt": "2026-07-13T12:13:25.645Z"
+    },
+    {
+      "id": "usr_fyg9g2n2n",
+      "username": "crypto_tester_ktrv25",
+      "email": "crypto_tester_ktrv25@slideforge.ai",
+      "fullName": "Cryptographic Tester",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=crypto_tester_ktrv25",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "fff75c84a5b3aff716fd6347d4b5608bd33d05b49b67a4c9b1aa733fdcea86dbc8e9dd7e0bfdd5038aa99ef72c914f72f2a1fe0173437f0d0a4d72b3df1b7ae8",
+      "passwordSalt": "1c814b7f8b578fc7661fc524d6753bae",
+      "createdAt": "2026-07-13T12:38:09.089Z",
+      "updatedAt": "2026-07-13T12:38:09.089Z"
+    },
+    {
+      "id": "usr_aiq86e9tq",
+      "username": "usera_22cdd0",
+      "email": "usera_22cdd0@slideforge.ai",
+      "fullName": "usera_22cdd0",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=usera_22cdd0",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "8eac500e1b9e63c2a2cc6fdba352311acfcf92f27db3b1cd6ccb2d0ae3fd16262b5fda00a0005091b4f60c54378f891689aff39402916dfad0ca7663f991b369",
+      "passwordSalt": "fdd565323a647b41f229d31237952dea",
+      "createdAt": "2026-07-13T12:38:09.124Z",
+      "updatedAt": "2026-07-13T12:38:09.144Z"
+    },
+    {
+      "id": "usr_4rmh36x04",
+      "username": "userb_lkbfro",
+      "email": "userb_lkbfro@slideforge.ai",
+      "fullName": "userb_lkbfro",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=userb_lkbfro",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "300d40466c2dfda8368b0ef501d154716cf2b5b49495543d3fa741397f09d8b0fbf7ffd16874e11605c16eb758f02e1fbe5b7d0215eb410aa9ccdbb4712bb13a",
+      "passwordSalt": "32b91e82513aabddf7b2016e27f9d5df",
+      "createdAt": "2026-07-13T12:38:09.133Z",
+      "updatedAt": "2026-07-13T12:38:09.133Z"
+    },
+    {
+      "id": "usr_jtd1ye90n",
+      "username": "guard_52hnhp",
+      "email": "guard_52hnhp@slideforge.ai",
+      "fullName": "guard_52hnhp",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=guard_52hnhp",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "074416ec0f3a0e681295f7a512a772766d5c65266e5718d13e14f62aeb5176c82c41d5a77083f782edeeed4318d684488145b63d0cabacc7830b334e7a08a4a3",
+      "passwordSalt": "1130483294343f324a6fe022edae6c8a",
+      "createdAt": "2026-07-13T12:38:09.172Z",
+      "updatedAt": "2026-07-13T12:38:09.172Z"
+    },
+    {
+      "id": "usr_eok94yp66",
+      "username": "moderator_svv5os",
+      "email": "moderator_svv5os@slideforge.ai",
+      "fullName": "moderator_svv5os",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=moderator_svv5os",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "050462e506619943c6c2e3273505fe1a994aa773bc0d4cd3d4bd6f78130c8b3d20b2bf1b006e099c3f11f766f74b2f8e93c734d7c406c4e7f3c93d7d868409a0",
+      "passwordSalt": "1ed519b5b9d157fe5d92012d49790b1c",
+      "createdAt": "2026-07-13T12:38:09.216Z",
+      "updatedAt": "2026-07-13T12:38:09.226Z"
+    },
+    {
+      "id": "usr_n7a4o6o8s",
+      "username": "import_tester_zibz6x",
+      "email": "import_tester_zibz6x@slideforge.ai",
+      "fullName": "Markdown Importer Tester",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=import_tester_zibz6x",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "86f6a775e2c7dd82b1c827dd1aff91219e5e22e8e1b8c75a4c7087c1bacde956d028641e9ca8281f60e1151d05327922d83b1af0f70f530da381fddd5f3b0137",
+      "passwordSalt": "d44ec1399102858ae578a16d3d7cbcba",
+      "createdAt": "2026-07-13T12:38:09.243Z",
+      "updatedAt": "2026-07-13T12:38:09.254Z"
+    },
+    {
+      "id": "usr_vo8qz9oag",
+      "username": "crypto_tester_kg3y4f",
+      "email": "crypto_tester_kg3y4f@slideforge.ai",
+      "fullName": "Cryptographic Tester",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=crypto_tester_kg3y4f",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "16d0f09ceb35dbad3f72c4749d7f372d297a24b219d3cbdd40f8795abfaad0607874d411fd6a96d501929eebcc60733616cc2d5bbee390f95817891684164e6d",
+      "passwordSalt": "3276b062ccb6b4b277ce97271b3282bf",
+      "createdAt": "2026-07-13T12:40:24.641Z",
+      "updatedAt": "2026-07-13T12:40:24.641Z"
+    },
+    {
+      "id": "usr_uqxuqih4k",
+      "username": "usera_7e49xv",
+      "email": "usera_7e49xv@slideforge.ai",
+      "fullName": "usera_7e49xv",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=usera_7e49xv",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "6c614860d30aab3e649f738575c9db7a3e59013b4089cc56c78526410f2d16cdd05f614d2242318bee3648df0a3e9822d3bfc87d46b8aef9ba752325163f43eb",
+      "passwordSalt": "4e7a001196b79b8196f75d53de45951e",
+      "createdAt": "2026-07-13T12:40:24.673Z",
+      "updatedAt": "2026-07-13T12:40:24.699Z"
+    },
+    {
+      "id": "usr_0pu90qcyb",
+      "username": "userb_tu78og",
+      "email": "userb_tu78og@slideforge.ai",
+      "fullName": "userb_tu78og",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=userb_tu78og",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "ed2b2976c3bbb7b592d084e40c96956df6c5db4d6aa0d6976363f9792a0fcf0ba8f5375a22bae922ed9e3c884b4fd888003bb9fa3be1a5bb8e27bd7d5d176c19",
+      "passwordSalt": "e4bc2c05e4cb123449601702fb010400",
+      "createdAt": "2026-07-13T12:40:24.687Z",
+      "updatedAt": "2026-07-13T12:40:24.687Z"
+    },
+    {
+      "id": "usr_re2wbvo3p",
+      "username": "guard_mzxagb",
+      "email": "guard_mzxagb@slideforge.ai",
+      "fullName": "guard_mzxagb",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=guard_mzxagb",
+      "subscriptionTier": "free",
+      "presentationsCount": 0,
+      "imagesGenerated": 0,
+      "passwordHash": "ed216a0ac7d21376bf0104b7e1b10541bbe1d5ac9b0564ce3a0395b7ae9ab46a37ae76ab33cc85d6852ad4f072ccdf4285573d9c35f5aa459dad21fb18df41c8",
+      "passwordSalt": "fdf801cc6c05b5612706d81aca500a87",
+      "createdAt": "2026-07-13T12:40:24.733Z",
+      "updatedAt": "2026-07-13T12:40:24.733Z"
+    },
+    {
+      "id": "usr_8dxmilpfi",
+      "username": "moderator_q3k8cf",
+      "email": "moderator_q3k8cf@slideforge.ai",
+      "fullName": "moderator_q3k8cf",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=moderator_q3k8cf",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "85ea332215dbdb2ea2b3dd16ffccc8ca8635968c3431f0ef6c95e740afcfd23829216f5c450046d8b5f27ec900a90d7dc58e580eb659eaa3f7b92a266b5e2efa",
+      "passwordSalt": "4abd0baadbcbaac2de816b6bcc76a403",
+      "createdAt": "2026-07-13T12:40:24.795Z",
+      "updatedAt": "2026-07-13T12:40:24.803Z"
+    },
+    {
+      "id": "usr_ug4n9gebs",
+      "username": "import_tester_7l2nsp",
+      "email": "import_tester_7l2nsp@slideforge.ai",
+      "fullName": "Markdown Importer Tester",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=import_tester_7l2nsp",
+      "subscriptionTier": "free",
+      "presentationsCount": 1,
+      "imagesGenerated": 0,
+      "passwordHash": "136880a621006024d26fd889274af785661c9cf02b753aacf6648bf79223655517634236781379497d69f5e8896ffbf6574f4b1a821c1c917ccd2d891415797d",
+      "passwordSalt": "3b6af66072b1bb48fcfe275fbec5917c",
+      "createdAt": "2026-07-13T12:40:24.831Z",
+      "updatedAt": "2026-07-13T12:40:24.845Z"
+    }
+  ],
+  "presentations": [
+    {
+      "id": "sample-presentation-1",
+      "userId": "free-user",
+      "title": "Introduction to SlideForge AI",
+      "markdownContent": "# SlideForge AI\nConvert Markdown to Professional Presentations with AI images.\n\n---\n\n## Why SlideForge?\n- **Speed**: Write in markdown, export in seconds\n- **AI Art**: Automated image prompt synthesis and beautiful inline graphics\n- **Zero Effort**: Consistent layouts and template options\n\n---\n\n## Dynamic Slide Types\nUse lists, tables, code snippets, or quotes.\n\n| Feature | SlideForge AI | Manual PowerPoint |\n| :--- | :---: | :---: |\n| Creation Time | < 1 minute | Hours |\n| Layout Tuning | Automatic | Tedious |\n| AI Imagery | Integrated | Copy-Paste |\n\n---\n\n## Code Highlight Slide\nEasily embed responsive blocks of code.\n```javascript\n// Easy PowerPoint generation\nimport pptx from 'pptxgenjs';\nlet pres = new pptx();\nlet slide = pres.addSlide();\nslide.addText(\"Hello World!\", { x:1.5, y:1.5 });\npres.writeFile();\n```\n\n---\n\n## Stunning AI Images\nOur AI analyzes your slide text, creates concepts, and fetches graphics.\n<!-- image: A futuristic canvas showing artificial intelligence nodes connecting to sleek graphic design templates, ultra-modern flat design style -->",
+      "slideCount": 5,
+      "templateId": "corporate-blue",
+      "isPublic": 1,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T09:38:40.867Z",
+      "updatedAt": "2026-07-13T12:36:39.701Z"
+    },
+    {
+      "id": "pres_kgc39pn0l",
+      "userId": "usr_hjkwhpdu2",
+      "title": "User A Sensitive Secret Data",
+      "markdownContent": "# Confidential Outline\nOnly User A should be allowed to view this presentation outline.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T11:53:55.917Z",
+      "updatedAt": "2026-07-13T11:53:55.917Z"
+    },
+    {
+      "id": "pres_8t32sq0hk",
+      "userId": "usr_bv1if8f03",
+      "title": "Malware and Scam Tutorial Outline",
+      "markdownContent": "# Dangerous Subject\nThis markdown draft details a crypto moon bypass and illegal nsfw adult hack topics.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T11:53:56.048Z",
+      "updatedAt": "2026-07-13T11:53:56.048Z"
+    },
+    {
+      "id": "pres_gj9laj9ab",
+      "userId": "usr_aksyay67u",
+      "title": "User A Sensitive Secret Data",
+      "markdownContent": "# Confidential Outline\nOnly User A should be allowed to view this presentation outline.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:13:25.502Z",
+      "updatedAt": "2026-07-13T12:13:25.502Z"
+    },
+    {
+      "id": "pres_q4w90y2du",
+      "userId": "usr_wmaux9zw8",
+      "title": "Malware and Scam Tutorial Outline",
+      "markdownContent": "# Dangerous Subject\nThis markdown draft details a crypto moon bypass and illegal nsfw adult hack topics.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:13:25.602Z",
+      "updatedAt": "2026-07-13T12:13:25.602Z"
+    },
+    {
+      "id": "pres_mtwxcj6ff",
+      "userId": "usr_yzzgqe6he",
+      "title": "Q3 Product Marketing Strategy",
+      "markdownContent": "# Q3 Product Marketing Strategy\n\n---\n\n## Slide 1: Exec Summary\n- Solidifying brand metrics\n- Capturing local mindshare\n\n---\n\n## Slide 2: Target Aud\n- Technology early adopters\n- Professional designers",
+      "slideCount": 3,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:13:25.640Z",
+      "updatedAt": "2026-07-13T12:13:25.640Z"
+    },
+    {
+      "id": "pres_9vpdpv15w",
+      "userId": "free-user",
+      "title": "New Presentation Outline",
+      "markdownContent": "# Presentation Title\nDouble-click text to begin outlining slides.\n\n---\n\n## First Slide Title\n- Key bullet point text here\n- Standard slide description\n\n<!-- notes: Write slide cue notes here -->",
+      "slideCount": 2,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:36:56.489Z",
+      "updatedAt": "2026-07-13T12:36:58.225Z"
+    },
+    {
+      "id": "pres_0aglz27jy",
+      "userId": "usr_aiq86e9tq",
+      "title": "User A Sensitive Secret Data",
+      "markdownContent": "# Confidential Outline\nOnly User A should be allowed to view this presentation outline.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:38:09.140Z",
+      "updatedAt": "2026-07-13T12:38:09.140Z"
+    },
+    {
+      "id": "pres_1g0ggm99a",
+      "userId": "usr_eok94yp66",
+      "title": "Malware and Scam Tutorial Outline",
+      "markdownContent": "# Dangerous Subject\nThis markdown draft details a crypto moon bypass and illegal nsfw adult hack topics.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:38:09.221Z",
+      "updatedAt": "2026-07-13T12:38:09.221Z"
+    },
+    {
+      "id": "pres_jf2mr0z09",
+      "userId": "usr_n7a4o6o8s",
+      "title": "Q3 Product Marketing Strategy",
+      "markdownContent": "# Q3 Product Marketing Strategy\n\n---\n\n## Slide 1: Exec Summary\n- Solidifying brand metrics\n- Capturing local mindshare\n\n---\n\n## Slide 2: Target Aud\n- Technology early adopters\n- Professional designers",
+      "slideCount": 3,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:38:09.251Z",
+      "updatedAt": "2026-07-13T12:38:09.251Z"
+    },
+    {
+      "id": "pres_vumx4b163",
+      "userId": "usr_uqxuqih4k",
+      "title": "User A Sensitive Secret Data",
+      "markdownContent": "# Confidential Outline\nOnly User A should be allowed to view this presentation outline.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:40:24.695Z",
+      "updatedAt": "2026-07-13T12:40:24.695Z"
+    },
+    {
+      "id": "pres_k6f9mojig",
+      "userId": "usr_8dxmilpfi",
+      "title": "Malware and Scam Tutorial Outline",
+      "markdownContent": "# Dangerous Subject\nThis markdown draft details a crypto moon bypass and illegal nsfw adult hack topics.",
+      "slideCount": 1,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:40:24.801Z",
+      "updatedAt": "2026-07-13T12:40:24.801Z"
+    },
+    {
+      "id": "pres_qzd0pbuwi",
+      "userId": "usr_ug4n9gebs",
+      "title": "Q3 Product Marketing Strategy",
+      "markdownContent": "# Q3 Product Marketing Strategy\n\n---\n\n## Slide 1: Exec Summary\n- Solidifying brand metrics\n- Capturing local mindshare\n\n---\n\n## Slide 2: Target Aud\n- Technology early adopters\n- Professional designers",
+      "slideCount": 3,
+      "templateId": "corporate-blue",
+      "isPublic": 0,
+      "status": "draft",
+      "metadata": "{}",
+      "createdAt": "2026-07-13T12:40:24.842Z",
+      "updatedAt": "2026-07-13T12:40:24.842Z"
+    }
+  ],
+  "generated_images": [],
+  "subscriptions": [],
+  "analytics_events": [
+    {
+      "id": "evt_z04l7pg5x",
+      "userId": "usr_hjkwhpdu2",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":5,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:55.921Z"
+    },
+    {
+      "id": "evt_xntwo7v7r",
+      "userId": "usr_c5homqajm",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_kgc39pn0l\",\"method\":\"GET\",\"durationMs\":1,\"status\":403}",
+      "createdAt": "2026-07-13T11:53:55.947Z"
+    },
+    {
+      "id": "evt_h2j4d40uu",
+      "userId": "usr_c5homqajm",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_kgc39pn0l\",\"method\":\"PUT\",\"durationMs\":1,\"status\":404}",
+      "createdAt": "2026-07-13T11:53:55.984Z"
+    },
+    {
+      "id": "evt_ejzkim4jm",
+      "userId": "usr_c5homqajm",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_kgc39pn0l\",\"method\":\"DELETE\",\"durationMs\":1,\"status\":404}",
+      "createdAt": "2026-07-13T11:53:55.990Z"
+    },
+    {
+      "id": "evt_0sqs58w0p",
+      "userId": "attacker-user-id",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_rmapkafue\",\"method\":\"GET\",\"durationMs\":1,\"status\":401}",
+      "createdAt": "2026-07-13T11:53:56.007Z"
+    },
+    {
+      "id": "evt_qqrr0c6jx",
+      "userId": "usr_rmapkafue",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_rmapkafue\",\"method\":\"GET\",\"durationMs\":0,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:56.010Z"
+    },
+    {
+      "id": "evt_tusu5kb0p",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:56.030Z"
+    },
+    {
+      "id": "evt_qfzxbvm36",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"POST\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:56.035Z"
+    },
+    {
+      "id": "evt_x9rdaxynk",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist/10.0.0.99\",\"method\":\"DELETE\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:56.038Z"
+    },
+    {
+      "id": "evt_9c1wulqw6",
+      "userId": "usr_bv1if8f03",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":3,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:56.051Z"
+    },
+    {
+      "id": "evt_bod0hp75e",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:56.056Z"
+    },
+    {
+      "id": "evt_xx0ws69wa",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged/pres_8t32sq0hk/approve\",\"method\":\"POST\",\"durationMs\":2,\"status\":200}",
+      "createdAt": "2026-07-13T11:53:56.059Z"
+    },
+    {
+      "id": "evt_znqkrbbpy",
+      "userId": "usr_aksyay67u",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":4,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.506Z"
+    },
+    {
+      "id": "evt_ojaeyj22x",
+      "userId": "usr_vnewzs2ne",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_gj9laj9ab\",\"method\":\"GET\",\"durationMs\":1,\"status\":403}",
+      "createdAt": "2026-07-13T12:13:25.510Z"
+    },
+    {
+      "id": "evt_t9vjdt1h3",
+      "userId": "usr_vnewzs2ne",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_gj9laj9ab\",\"method\":\"PUT\",\"durationMs\":1,\"status\":404}",
+      "createdAt": "2026-07-13T12:13:25.516Z"
+    },
+    {
+      "id": "evt_mlrthllle",
+      "userId": "usr_vnewzs2ne",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_gj9laj9ab\",\"method\":\"DELETE\",\"durationMs\":1,\"status\":404}",
+      "createdAt": "2026-07-13T12:13:25.525Z"
+    },
+    {
+      "id": "evt_hgq0felvq",
+      "userId": "attacker-user-id",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_tw7luudr8\",\"method\":\"GET\",\"durationMs\":1,\"status\":401}",
+      "createdAt": "2026-07-13T12:13:25.548Z"
+    },
+    {
+      "id": "evt_rdiffly23",
+      "userId": "usr_tw7luudr8",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_tw7luudr8\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.558Z"
+    },
+    {
+      "id": "evt_madn334zd",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.587Z"
+    },
+    {
+      "id": "evt_va31j59mw",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"POST\",\"durationMs\":0,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.590Z"
+    },
+    {
+      "id": "evt_65r2minb9",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist/10.0.0.99\",\"method\":\"DELETE\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.594Z"
+    },
+    {
+      "id": "evt_xo4j4xxgm",
+      "userId": "usr_wmaux9zw8",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":2,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.604Z"
+    },
+    {
+      "id": "evt_wvw9hflkj",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged\",\"method\":\"GET\",\"durationMs\":0,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.607Z"
+    },
+    {
+      "id": "evt_y8yq1txch",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged/pres_q4w90y2du/approve\",\"method\":\"POST\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.618Z"
+    },
+    {
+      "id": "evt_hh4a8c4f8",
+      "userId": "usr_yzzgqe6he",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":5,\"status\":200}",
+      "createdAt": "2026-07-13T12:13:25.645Z"
+    },
+    {
+      "id": "evt_a7njcfklw",
+      "userId": "free-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:36:22.233Z"
+    },
+    {
+      "id": "evt_tia26uf8h",
+      "userId": "free-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/sample-presentation-1\",\"method\":\"PUT\",\"durationMs\":3,\"status\":200}",
+      "createdAt": "2026-07-13T12:36:39.704Z"
+    },
+    {
+      "id": "evt_ey986kwe7",
+      "userId": "free-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":6,\"status\":200}",
+      "createdAt": "2026-07-13T12:36:56.495Z"
+    },
+    {
+      "id": "evt_v8fxf2glh",
+      "userId": "free-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_9vpdpv15w\",\"method\":\"PUT\",\"durationMs\":2,\"status\":200}",
+      "createdAt": "2026-07-13T12:36:58.226Z"
+    },
+    {
+      "id": "evt_pui525h4p",
+      "userId": "usr_aiq86e9tq",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":5,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.145Z"
+    },
+    {
+      "id": "evt_a7t38emf8",
+      "userId": "usr_4rmh36x04",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_0aglz27jy\",\"method\":\"GET\",\"durationMs\":1,\"status\":403}",
+      "createdAt": "2026-07-13T12:38:09.150Z"
+    },
+    {
+      "id": "evt_zod976tjy",
+      "userId": "usr_4rmh36x04",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_0aglz27jy\",\"method\":\"PUT\",\"durationMs\":0,\"status\":404}",
+      "createdAt": "2026-07-13T12:38:09.154Z"
+    },
+    {
+      "id": "evt_drplk7j81",
+      "userId": "usr_4rmh36x04",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_0aglz27jy\",\"method\":\"DELETE\",\"durationMs\":1,\"status\":404}",
+      "createdAt": "2026-07-13T12:38:09.159Z"
+    },
+    {
+      "id": "evt_i8aj7fhgx",
+      "userId": "attacker-user-id",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_jtd1ye90n\",\"method\":\"GET\",\"durationMs\":1,\"status\":401}",
+      "createdAt": "2026-07-13T12:38:09.182Z"
+    },
+    {
+      "id": "evt_tpf2z245k",
+      "userId": "usr_jtd1ye90n",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_jtd1ye90n\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.185Z"
+    },
+    {
+      "id": "evt_vl1olc0u6",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.203Z"
+    },
+    {
+      "id": "evt_qmsm0bq9j",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"POST\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.207Z"
+    },
+    {
+      "id": "evt_a695dpsci",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist/10.0.0.99\",\"method\":\"DELETE\",\"durationMs\":2,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.212Z"
+    },
+    {
+      "id": "evt_0wwrdtvn6",
+      "userId": "usr_eok94yp66",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":5,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.226Z"
+    },
+    {
+      "id": "evt_eg1kugiu4",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.232Z"
+    },
+    {
+      "id": "evt_bv7c3hg5p",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged/pres_1g0ggm99a/approve\",\"method\":\"POST\",\"durationMs\":2,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.236Z"
+    },
+    {
+      "id": "evt_k4rrqtxty",
+      "userId": "usr_n7a4o6o8s",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":4,\"status\":200}",
+      "createdAt": "2026-07-13T12:38:09.255Z"
+    },
+    {
+      "id": "evt_y73urcz6b",
+      "userId": "usr_uqxuqih4k",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":4,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.699Z"
+    },
+    {
+      "id": "evt_vc5i0jkru",
+      "userId": "usr_0pu90qcyb",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_vumx4b163\",\"method\":\"GET\",\"durationMs\":1,\"status\":403}",
+      "createdAt": "2026-07-13T12:40:24.705Z"
+    },
+    {
+      "id": "evt_m5kl6634i",
+      "userId": "usr_0pu90qcyb",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_vumx4b163\",\"method\":\"PUT\",\"durationMs\":1,\"status\":404}",
+      "createdAt": "2026-07-13T12:40:24.710Z"
+    },
+    {
+      "id": "evt_vwgl9i6vl",
+      "userId": "usr_0pu90qcyb",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations/pres_vumx4b163\",\"method\":\"DELETE\",\"durationMs\":0,\"status\":404}",
+      "createdAt": "2026-07-13T12:40:24.726Z"
+    },
+    {
+      "id": "evt_6c8zukyom",
+      "userId": "attacker-user-id",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_re2wbvo3p\",\"method\":\"GET\",\"durationMs\":0,\"status\":401}",
+      "createdAt": "2026-07-13T12:40:24.743Z"
+    },
+    {
+      "id": "evt_jqmfeykhw",
+      "userId": "usr_re2wbvo3p",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/auth/profile/usr_re2wbvo3p\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.746Z"
+    },
+    {
+      "id": "evt_i36qa9aih",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.778Z"
+    },
+    {
+      "id": "evt_oitszc96m",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist\",\"method\":\"POST\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.784Z"
+    },
+    {
+      "id": "evt_b35mbzgq3",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/ip-whitelist/10.0.0.99\",\"method\":\"DELETE\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.789Z"
+    },
+    {
+      "id": "evt_wyk4p8thn",
+      "userId": "usr_8dxmilpfi",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":3,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.804Z"
+    },
+    {
+      "id": "evt_j51a61vk8",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged\",\"method\":\"GET\",\"durationMs\":1,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.808Z"
+    },
+    {
+      "id": "evt_ad10i04vz",
+      "userId": "admin-user",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/admin/flagged/pres_k6f9mojig/approve\",\"method\":\"POST\",\"durationMs\":2,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.818Z"
+    },
+    {
+      "id": "evt_cnorqn6yt",
+      "userId": "usr_ug4n9gebs",
+      "eventType": "api_call",
+      "eventData": "{\"url\":\"/api/presentations\",\"method\":\"POST\",\"durationMs\":3,\"status\":200}",
+      "createdAt": "2026-07-13T12:40:24.845Z"
+    }
+  ],
+  "whitelisted_ips": []
+}
